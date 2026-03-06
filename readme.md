@@ -23,6 +23,7 @@ solutions you need to know about from the industry
 
 - [Nanonets](https://nanonets.com)
 - [Ks2](https://www.ks2.fr/)
+- [ParseFlow](https://parseflow-dashboard.vercel.app) — REST API for invoice and document parsing. Upload PDF/image, get structured JSON (vendor, amounts, dates, line items). Free tier: 50 parses/month.
 
 ## Research 
 
